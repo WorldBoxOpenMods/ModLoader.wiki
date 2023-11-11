@@ -1,2 +1,1 @@
-[![zh](https://img.shields.io/badge/zh-简体中文-red.svg)](https://github.com/WorldBoxOpenMods/ModLoader/wiki/Home)
-[![en](https://img.shields.io/badge/en-English-green.svg)](https://github.com/WorldBoxOpenMods/ModLoader/wiki/Home_en)
+Wiki
