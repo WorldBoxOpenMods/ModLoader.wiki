@@ -41,10 +41,10 @@ tab.UpdateLayout();
 
 tab是前面创建的PowersTab实例. 
 
-showModInfoPowerButton, spawnHumanPowerButton, spawnElfPowerButton是三个假设的已经创建的[PowerButton](类介绍-PowerButton.md)实例.
+showModInfoPowerButton, spawnHumanPowerButton, spawnElfPowerButton是三个假设的已经创建的[PowerButton](类介绍-PowerButton)实例.
 
 最后一行将会更新PowersTab的布局, 使其生效.
 
-[下一节](Mod制作教程3-语言文件.md)
+[下一节](Mod制作教程3-语言文件)
 
-[回到主页](Mod制作教程主页.md)
+[回到主页](Mod制作教程主页)

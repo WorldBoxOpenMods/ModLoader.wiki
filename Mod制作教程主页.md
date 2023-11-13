@@ -88,5 +88,5 @@ mod.json 通过[JSON](https://www.runoob.com/json/json-tutorial.html)格式来�
 将ModClass.cs中的命名空间"CHANGEME"替换为你自己的Mod命名空间, 保证不会与其他模组重复即可.
 
 # 2~N. 添加内容
-1. [创建并管理你的PowersTab](Mod制作教程2-交互栏.md)
-2. [创建并管理你的语言文件](Mod制作教程3-语言文件.md)
+1. [创建并管理你的PowersTab](Mod制作教程2-交互栏)
+2. [创建并管理你的语言文件](Mod制作教程3-语言文件)

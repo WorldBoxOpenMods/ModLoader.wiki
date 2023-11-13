@@ -13,7 +13,7 @@ NeoModLoader支持加载/识别多种Mod格式, 你可以使用任何一种格�
 2. BepInEx插件
 3. NCMS格式的Mod
 
-这里主要介绍实现IMod的原生Mod的制作方法. 跳转至[教程页](Mod制作教程主页.md)
+这里主要介绍实现IMod的原生Mod的制作方法. 跳转至[教程页](Mod制作教程主页)
 
 BepInEx教程见[谷歌搜索](https://www.google.com/search?q=BepInEx插件教程)
 
