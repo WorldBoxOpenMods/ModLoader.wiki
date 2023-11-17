@@ -1,0 +1,32 @@
+# 创建并管理你的模组配置
+
+在NeoModLoader提供了简单的方法来管理一系列配置/设置, 并提供了友好的用户交互界面. 如下图所示:
+
+![ModConfig](https://raw.githubusercontent.com/WorldBoxOpenMods/ModLoader/master/.github/ASSETS/MODCONFIG.png)
+
+对于这样的配置, 你需要你的模组实现`IConfigurable`接口, 并通过`GetConfig`提供一个ModConfig实例传递和接收配置信息(当然, 如果你要用这个来实现其他的设置交互也是可以的).
+
+对于BasicMod, 不需要考虑上面那句话, 你只需要在你的模组文件夹下创建一个`default_config.json`文件(ModTemplate已经为你创建好了这个文件), 
+并在其中添加/编辑你的配置信息即可.
+
+`default_config.json`故名思意, 提供默认的配置信息, 在加载后会被写入到玩家的长期数据中. 
+对于在`default_config.json`中新增的项, NeoModLoader会自动将其添加到玩家的长期数据中.
+
+## default_config.json编辑
+
+`default_config.json`的格式为[JSON](https://www.runoob.com/json/json-tutorial.html), 你可以使用任何文本编辑器来编辑它.
+
+该文件将会被解析为一个`Dictionary<string, List<ModConfigItem>>`实例, 其中`string`为配置组的名称, `List<ModConfigItem>`为从上到下依次排列的配置项.
+
+对于`ModConfigItem`, 你需要提供以下信息:
+
+1. `Id`: 配置项的唯一标识符, 用于在代码中获取配置项的值.
+2. `Type`: 配置项的类型, 目前有效的有`SWITCH`(开关), `SLIDER`(滑动条), `TEXT`(文本输入框).
+3. `IconPath`: 配置项的图标路径, 将会通过`Resources.Load`进行加载, 路径基于根目录. 如果不需要图标, 则可以不填写此项.
+4. `TextVal`: 如果`Type`=="TEXT", 则需填写此项(string), 作为文本输入框的默认值.
+5. `FloatVal`: 如果`Type`=="SLIDER", 则需填写此项(float), 作为滑动条的默认值.
+6. `BoolVal`: 如果`Type`=="SWITCH", 则需填写此项(bool), 作为开关的默认值.
+
+[上一节](Mod制作教程4-按钮)
+
+[回到主页](Mod制作教程主页)

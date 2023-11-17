@@ -20,7 +20,7 @@ var button = PowerButtonCreator.CreateWindowButton("ButtonId", "WindowId", iconS
 | customParent   | Transform | 按钮的父物体(可选)          | 如果为null, 则需要后期自行指定(如PowersTab::AddPowerButton)                    |
 | customPosition | Vector2   | 按钮的位置(可选)           |                                                                   |
 
-### 2. 创建一个普通的使用GodPower的按钮
+### 2. 创建一个普通的使用[GodPower](类介绍-GodPower)的按钮
 
 ```csharp
 var button = PowerButtonCreator.CreateGodPowerButton("GodPowerId", iconSprite, customParent, customPosition);
@@ -45,3 +45,9 @@ var button = PowerButtonCreator.CreateToggleButton("GodPowerId", iconSprite, cus
 | iconSprite     | Sprite    | 按钮的图标                     |                                                                                                                                                                                      |
 | customParent   | Transform | 按钮的父物体(可选)                | 如果为null, 则需要后期自行指定(如PowersTab::AddPowerButton)                                                                                                                                       |
 | customPosition | Vector2   | 按钮的位置(可选)                 |                                                                                                                                                                                      |
+
+[上一节](Mod制作教程3-语言文件)
+
+[下一节](Mod制作教程5-模组配置)
+
+[回到主页](Mod制作教程主页)
