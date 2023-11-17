@@ -9,9 +9,12 @@
 接下来, 你需要一个文本编辑器, 用于编辑代码. 
 
 如果支持的话，推荐使用[Visual Studio](https://visualstudio.microsoft.com/zh-hans/vs/community/), 
+
+如果有钱/学生的话, 推荐使用[JetBrains Rider](https://www.jetbrains.com/rider/),
+
 轻量级推荐使用[Visual Studio Code](https://code.visualstudio.com/). 当然你也可以用记事本.
 
-以及, 最基础的C#语言知识.
+以及, [最基础的C#语言知识](https://www.runoob.com/csharp/csharp-tutorial.html)(别tmd连访问权限都看不懂).
 
 最重要的, 安装WorldBox和NeoModLoader.
 
@@ -87,6 +90,20 @@ mod.json 通过[JSON](https://www.runoob.com/json/json-tutorial.html)格式来�
 
 将ModClass.cs中的命名空间"CHANGEME"替换为你自己的Mod命名空间, 保证不会与其他模组重复即可.
 
+到这里, 实际上已经完成了一个最简单的Mod. 如果没有出错的话，启动游戏后，可以在终端看到
+```log
+[NML][ModTemplate]: OnLoad
+[NML][ModTemplate]: Hello World!
+[NML][ModTemplate]: Loaded
+```
+除此之外, 在ModLoader提供的Mod管理界面中, 你也可以看到你的Mod.
+
+后面的教程只是对原版部分功能的解释, 以及介绍封装后的一些功能, 你可以选择性地阅读[推荐的内容](Mod制作教程主页#推荐的内容).
+
 # 2~N. 添加内容
+1. [创建并管理你的PowersTab](Mod制作教程2-交互栏)
+2. [创建并管理你的语言文件](Mod制作教程3-语言文件)
+
+# 推荐的内容
 1. [创建并管理你的PowersTab](Mod制作教程2-交互栏)
 2. [创建并管理你的语言文件](Mod制作教程3-语言文件)
