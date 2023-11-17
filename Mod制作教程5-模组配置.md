@@ -16,7 +16,7 @@
 
 `default_config.json`的格式为[JSON](https://www.runoob.com/json/json-tutorial.html), 你可以使用任何文本编辑器来编辑它.
 
-该文件将会被解析为一个`Dictionary<string, List<ModConfigItem>>`实例, 其中`string`为配置组的名称, `List<ModConfigItem>`为从上到下依次排列的配置项.
+该文件将会被解析为一个`Dictionary<string, List<ModConfigItem>>`实例, 其中`string`为配置组的名称`groupId`, `List<ModConfigItem>`为从上到下依次排列的配置项.
 
 对于`ModConfigItem`, 你需要提供以下信息:
 
@@ -27,7 +27,7 @@
 5. `FloatVal`: 如果`Type`=="SLIDER", 则需填写此项(float), 作为滑动条的默认值.
 6. `BoolVal`: 如果`Type`=="SWITCH", 则需填写此项(bool), 作为开关的默认值.
 
-除此之外, 你还需要为`Id`提供语言文本, 你应该知道怎么做的.
+除此之外, 你还需要为`groupId`和`Id`提供语言文本, 你应该知道怎么做的.
 
 [上一节](Mod制作教程4-按钮)
 
