@@ -17,10 +17,15 @@ NeoModLoader提供的Handler都是抽象类，需要自行继承并实现抽象�
 
 ## NeoModLoader提供的Listener和Handler
 
-| Listener                                                                                                                      | Handler                                                                                                                    | 参数                                      | 说明    |
-|-------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|-------|
-| [CityCreateListener](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/listeners/CityCreateListener.cs) | [CityCreateHandler](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/handlers/CityCreateHandler.cs) | City pCity 创建的城市                        | 城市创建后 |
-| [ClanCreateListener](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/listeners/ClanCreateListener.cs) | [ClanCreateHandler](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/handlers/ClanCreateHandler.cs) | Clan pClan 创建的家族<br/>Actor pActor 家族创始人 | 家族创建后 |
+| Listener                                                                                                                            | Handler                                                                                                                          | 说明   |
+|-------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|------|
+| [CityCreateListener](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/listeners/CityCreateListener.cs)       | [CityCreateHandler](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/handlers/CityCreateHandler.cs)       | 城市创建 |
+| [ClanCreateListener](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/listeners/ClanCreateListener.cs)       | [ClanCreateHandler](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/handlers/ClanCreateHandler.cs)       | 家族创建 |
+| [CultureCreateListener](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/listeners/CultureCreateListener.cs) | [CultureCreateHandler](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/handlers/CultureCreateHandler.cs) | 文化创建 |
+| [KingdomSetupListener](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/listeners/KingdomSetupListener.cs)   | [KingdomSetupHandler](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/handlers/KingdomSetupHandler.cs)   | 国家创建 |
+| [PlotStartListener](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/listeners/PlotStartListener.cs)         | [PlotStartHandler](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/handlers/PlotStartHandler.cs)         | 事件开始 |
+| [WarStartListener](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/listeners/WarStartListener.cs)           | [WarStartHandler](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/handlers/WarStartHandler.cs)           | 战争开始 |
+| [WarEndListener](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/listeners/WarEndListener.cs)               | [WarEndHandler](https://github.com/WorldBoxOpenMods/ModLoader/blob/master/general/event/handlers/WarEndHandler.cs)               | 战争结束 |
 
 
 ## 更多的监听器
