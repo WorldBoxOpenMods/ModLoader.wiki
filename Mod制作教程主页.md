@@ -100,6 +100,8 @@ mod.json 通过[JSON](https://www.runoob.com/json/json-tutorial.html)格式来�
 
 后面的教程只是对原版部分功能的解释, 以及介绍封装后的一些功能, 你可以选择性地阅读[推荐的内容](Mod制作教程主页#推荐的内容).
 
+在本教程中提及的内容的大部分示例代码将会集中于仓库[ModExample](https://github.com/WorldBoxOpenMods/ModExample)
+
 # 2~N. 添加内容
 1. [创建并管理你的PowersTab](Mod制作教程2-交互栏)
 2. [创建并管理你的语言文件](Mod制作教程3-语言文件)
