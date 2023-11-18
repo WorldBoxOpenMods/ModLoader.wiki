@@ -29,3 +29,9 @@ trait.base_stats[S.damage] = 10;        // 10点的攻击力加成
 
 AssetManager.traits.Add(trait);         // 将这个特质添加到特质表里
 ```
+
+[上一节](Mod制作教程6-资源加载)
+
+[下一节](Mod制作教程7-装备)
+
+[回到主页](Mod制作教程主页)

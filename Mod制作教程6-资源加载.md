@@ -80,3 +80,9 @@ GameResources
 
 将会对example2.png, example3.png 以及 folderA 中的example.png和example4.png使用"Default"中的配置. 
 对于根目录下的example.png, 会使用"Specific"中的配置.
+
+[上一节](Mod制作教程5-模组配置)
+
+[下一节](Mod制作教程6-特质)
+
+[回到主页](Mod制作教程主页)
