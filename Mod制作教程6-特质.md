@@ -12,3 +12,20 @@
 - 特质的oppositeArr是单向的. 如特质A的oppositeArr包含了特质B, 而特质B的oppositeArr不包含特质A, 那么结果会是当添加特质A时, 会自动移除特质B, 反之不然. 具体的需要自行翻阅文档/源码
 - path_icon的起点是根目录
 - 特质的名字和描述的locale key分别是"trait_{id}", "trait_{id}_info"
+- birth的取值是[0, 100], 不是[0, 1]
+
+为了照顾新人, 这里还是给出一个简单的示例和解释
+
+```csharp
+var trait = new ActorTrait(){
+    id = "example",                     // 唯一标识符
+    path_icon = "ui/icons/neomodloader",// 图标路径
+    type = TraitType.Positive,          // 类型, 正面特质
+    birth = 50f,                        // 出生携带概率50%
+    group_id = TraitGroup.fun           // fun特质组
+};
+
+trait.base_stats[S.damage] = 10;        // 10点的攻击力加成
+
+AssetManager.traits.Add(trait);         // 将这个特质添加到特质表里
+```
