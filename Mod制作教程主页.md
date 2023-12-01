@@ -22,7 +22,7 @@
 
 ## 1.1 创建项目文件夹
 
-以[此仓库](https://github.com/WorldBoxOpenMods/ModTemplate)作为模板(use as template), clone到Mods文件夹下.
+以[ModTemplate](https://github.com/WorldBoxOpenMods/ModTemplate)作为模板(Use this template), clone到Mods文件夹下.
 
 如果你不知道如何使用git, 请参考[这篇教程](https://www.liaoxuefeng.com/wiki/896043488029600/896067074338496).
 
