@@ -20,3 +20,4 @@
 - 保证你的Reload方法不会重复添加键值对(特指`Dictionary::Add`), 尽量保证覆写而非添加
 - `AssetLibrary<T>::Add`的覆写并不是完全安全的, 特别对于`ActorAsset`, `Actor`直接引用了`ActorAsset`实例, 覆写时并不会更新`Actor`的引用, 你需要自己手动更新或者仅更新`ActorAsset`的字段
 - 你可以在运行时给函数添加/删除`Hotfixable`特性
+- 由于匿名函数实际上是创建一个额外的命名函数, 而你并不能为匿名函数添加`Hotfixable`, 因此匿名函数不会被热更新
