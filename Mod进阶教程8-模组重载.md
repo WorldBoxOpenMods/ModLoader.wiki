@@ -18,3 +18,4 @@
 ## 注意
 
 - 保证你的Reload方法不会重复添加键值对(特指`Dictionary::Add`), 尽量保证覆写而非添加, `AssetLibrary<T>::Add`是安全的.
+- 你可以在运行时给函数添加/删除`Hotfixable`特性
