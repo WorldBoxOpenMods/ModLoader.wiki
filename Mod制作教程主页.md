@@ -118,3 +118,4 @@ mod.json 通过[JSON](https://www.runoob.com/json/json-tutorial.html)格式来�
 4. [管理你的资源文件](Mod制作教程6-资源加载)
 5. [模组依赖](Mod进阶教程6-模组依赖)
 6. [模组重载/热更新](Mod进阶教程8-模组重载)
+7. [兼容NCMS](Mod进阶教程9-NCMS与NML通用mod)
