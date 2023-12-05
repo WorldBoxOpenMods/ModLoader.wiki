@@ -26,6 +26,8 @@
 4. `TextVal`: 如果`Type`=="TEXT", 则需填写此项(string), 作为文本输入框的默认值.
 5. `FloatVal`: 如果`Type`=="SLIDER", 则需填写此项(float), 作为滑动条的默认值.
 6. `BoolVal`: 如果`Type`=="SWITCH", 则需填写此项(bool), 作为开关的默认值.
+7. `MinFloatVal`: 如果`Type`=="SLIDER", 则此项(float)有效, 作为滑动条的最小值, 默认为0.
+8. `MaxFloatVal`: 如果`Type`=="SLIDER", 则此项(float)有效, 作为滑动条的最大值, 默认为1.
 
 除此之外, 你还需要为`groupId`和`Id`提供语言文本, 你应该知道怎么做的.
 
