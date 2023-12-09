@@ -15,9 +15,11 @@
 5. 如果上传新模组, 则上面一栏留空, 如果编辑已上传的mod, 则上面一栏填写FileId(可以在创意工坊物品的URL中找到). 下面一栏填写更新日志(选填)
 
 6. 如果是上传新模组, 则需要验证身份(我现在也不知道为什么要这么做)
+    
+![image](https://github.com/WorldBoxOpenMods/ModLoader/assets/62230233/be90f398-5c60-4551-9676-76aa20b1b056)
 
-你需要有Discord的Modder role或者加入了Github的organization WorldBoxOpenMods.
+    你需要有Discord的Modder role或者加入了Github的organization WorldBoxOpenMods.
 
-如果你有Discord的Modder role并且Discord客户端正在运行, 应该是不需要验证的.
+    如果你有Discord的Modder role并且Discord客户端正在运行, 应该是不需要验证的.
 
-点击最右侧即跳过验证, 模组将会被分类到"Unverified Mod".
+    如果没有以上身份, 仍要上传, 则点击最右侧按钮跳过验证, 但模组将会被分类到"Unverified Mod".
