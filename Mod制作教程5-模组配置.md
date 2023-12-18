@@ -41,7 +41,22 @@
 }
 ```
 
+需要实现这样的函数
 
+```csharp
+namespace ANYNAMESPACE;
+
+class ExampleType
+{
+    void ExampleCallbackMethod(float pUpdatedValue)
+    {
+        // 你的回调函数代码
+    }
+}
+
+```
+
+需要注意的是, 对于模组配置窗口的修改, 会在窗口关闭后一并应用, 而不是在修改时同步.
 
 除此之外, 你还需要为`groupId`和`Id`提供语言文本, 你应该知道怎么做的.
 
