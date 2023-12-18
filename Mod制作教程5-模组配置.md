@@ -28,6 +28,20 @@
 6. `BoolVal`: 如果`Type`=="SWITCH", 则需填写此项(bool), 作为开关的默认值.
 7. `MinFloatVal`: 如果`Type`=="SLIDER", 则此项(float)有效, 作为滑动条的最小值, 默认为0.
 8. `MaxFloatVal`: 如果`Type`=="SLIDER", 则此项(float)有效, 作为滑动条的最大值, 默认为1.
+9. `Callback`: 回调函数, 可选项.
+
+对于`Callback`, 你需要定义一个静态函数, 这个函数接受一个参数(该`ModConfigItem`的值类型). 对于这样的`ModConfigItem`:
+
+```json
+{
+    "Id": "Example",
+    "Type": "SLIDER",
+    "FloatVal": 0.5,
+    "Callback": "ExampleType:ExampleCallbackMethod"
+}
+```
+
+
 
 除此之外, 你还需要为`groupId`和`Id`提供语言文本, 你应该知道怎么做的.
 
